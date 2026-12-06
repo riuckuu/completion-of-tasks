@@ -99,7 +99,7 @@ void calculator()
 		{
 			cout << "Только 2 числа" << endl;
 			cin.clear();
-			cin.clear(10000, '\n');
+			cin.ignore(10000, '\n');
 			return;
 		}
 
