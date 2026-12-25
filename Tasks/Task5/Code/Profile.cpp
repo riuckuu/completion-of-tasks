@@ -24,7 +24,7 @@ int main()
 
     cout << "Введи своё имя\n";
     getline(cin, name);
-    if (name.empty())
+    if (name.find_first_not_of(" \t") == string::npos)
     {
         cout << "Имя не может быть пустым\n";
         return 1;
@@ -32,7 +32,7 @@ int main()
 
     cout << "Введи свой город\n";
     getline(cin, city);
-    if (city.empty())
+    if (city.find_first_not_of(" \t") == string::npos)
     {
         cout << "Город не может быть пустым\n";
         return 1;
